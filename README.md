@@ -1,4 +1,4 @@
-# Discord Poll Bot
+# Guild Vote Bot
 
 Discord-бот для создания опросов, сбора голосов и публикации итогов. Проект рассчитан на Python, discord.py, PostgreSQL, SQLAlchemy, asyncpg, Alembic и Docker Compose.
 
@@ -24,10 +24,10 @@ python -m pip install -r requirements.txt
 Создайте `.env` на основе `.env.example`, укажите токен Discord-бота и URL PostgreSQL, затем запустите пакет:
 
 ```bash
-python -m discord_poll_bot
+python -m guild_vote_bot
 ```
 
-Исходный пакет находится в `discord_poll_bot`. Локальный `.env` не добавляется в Git.
+Исходный пакет находится в `guild_vote_bot`. Локальный `.env` не добавляется в Git.
 
 ## Документы
 

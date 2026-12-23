@@ -1,10 +1,10 @@
-"""Discord bot application entry point."""
+"""Guild Vote Bot application entry point."""
 
 import discord
 from discord.ext import commands
 
-from discord_poll_bot.config import Settings
-from discord_poll_bot.database import create_database
+from guild_vote_bot.config import Settings
+from guild_vote_bot.database import create_database
 
 
 class PollBot(commands.Bot):
